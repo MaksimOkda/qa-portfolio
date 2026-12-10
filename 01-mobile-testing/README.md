@@ -23,6 +23,6 @@
 - Blocked (заблокировано): 80
 
 ## 📁 Материалы проекта:
-👉 **[Открыть полный Отчёт о тестировании](https://docs.google.com/document/d/1ioCmtMt7SCW0bTs8sSloX7Hc5f2r746COxp6VGO6alE/edit?tab=t.0)**
+👉 **[Открыть полный Отчёт о тестировании](https://docs.google.com/document/d/1ioCmtMt7SCW0bTs8sSloX7Hc5f2r746COxp6VGO6alE/edit?tab=t.0)**(Google Диск)
 
 *Внутри отчета (по ссылке) доступны кликабельные ссылки на все чек-листы, тест-кейсы и таблицу с баг-репортами.*
